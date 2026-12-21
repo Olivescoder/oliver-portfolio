@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oliver | Professional Video Editor</title>
+    <title>Oliver Emad | Professional Video Editor</title>
+    <meta name="description" content="Oliver Emad edits cinematic YouTube documentaries, sports videos, branded content, and high-retention Shorts. 4+ years active, 150+ projects delivered.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oe-videoeditor.online/">
+    <meta property="og:title" content="Oliver Emad | Professional Video Editor">
+    <meta property="og:description" content="Long-form YouTube documentaries, sports edits, branded content, and high-retention Shorts.">
+    <meta property="og:image" content="https://oe-videoeditor.online/WhatsApp%20Image%202026-03-14%20at%2010.26.17%20AM.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Oliver Emad | Professional Video Editor">
+    <meta name="twitter:description" content="Long-form YouTube documentaries, sports edits, branded content, and high-retention Shorts.">
+    <meta name="twitter:image" content="https://oe-videoeditor.online/WhatsApp%20Image%202026-03-14%20at%2010.26.17%20AM.jpeg">
+    <link rel="canonical" href="https://oe-videoeditor.online/">
     <link rel="icon" href="Untitled-1.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -172,7 +183,7 @@ section { padding: 100px 0; }
 .about-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 160px;
+    gap: 72px;
     align-items: center;
 }
 .about-text h3 {
@@ -200,7 +211,7 @@ section { padding: 100px 0; }
 
 .about-stats {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1px;
     background: rgba(255,255,255,0.06);
     border-radius: 14px;
@@ -241,18 +252,19 @@ section { padding: 100px 0; }
     margin-bottom: 12px;
 }
 
-.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.skills { display: flex; flex-wrap: wrap; gap: 7px; }
 
 .skill-tag {
-    padding: 7px 14px;
+    padding: 6px 11px;
     background: rgba(138,0,255,0.08);
     border: 1px solid rgba(138,0,255,0.2);
     border-radius: 6px;
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     font-weight: 500;
     color: var(--gray-light);
     transition: var(--transition);
-    letter-spacing: 0.2px;
+    letter-spacing: 0.1px;
+    white-space: nowrap;
 }
 
 .skill-tag:hover {
@@ -513,14 +525,310 @@ section { padding: 100px 0; }
     user-select: none;
 }
 
+.video-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.video-views-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px;
+    background: rgba(138, 0, 255, 0.14);
+    border: 1px solid rgba(138, 0, 255, 0.35);
+    border-radius: 5px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #dfc2ff;
+    letter-spacing: 0.3px;
+}
+.video-channel-credit {
+    margin-top: 6px;
+    font-size: 0.78rem;
+    color: var(--gray);
+}
+.video-modal-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.video-modal-yt {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 204, 0, 0.35);
+    border-radius: 8px;
+    padding: 7px 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.video-modal-yt:hover { background: var(--accent); color: var(--dark); }
+.test-cut-note {
+    margin-top: 6px;
+    padding: 14px 18px;
+    background: rgba(138, 0, 255, 0.08);
+    border: 1px solid rgba(138, 0, 255, 0.28);
+    border-radius: 12px;
+    font-size: 0.88rem;
+    color: var(--gray-light);
+    line-height: 1.55;
+}
+.test-cut-note strong { color: var(--accent); }
+.contact-item, .contact-form { opacity: 1; transform: none; }
+
+/* Filter Tabs (subtle, matching brand) */
+.portfolio-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: -30px 0 42px;
+}
+.filter-btn {
+    padding: 8px 18px;
+    border-radius: 50px;
+    border: 1px solid rgba(138, 0, 255, 0.25);
+    background: rgba(13, 13, 13, 0.9);
+    color: var(--gray-light);
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+.filter-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+.filter-btn.active {
+    background: var(--gradient);
+    border-color: transparent;
+    color: var(--light);
+    box-shadow: 0 4px 18px rgba(138, 0, 255, 0.35);
+}
+.video-card.is-hidden { display: none; }
+
 /* Contact */
 .contact { background: var(--dark); }
-.contact-item {
-    display: flex; align-items: flex-start; gap: 20px; padding: 25px;
-    background: var(--dark-secondary); border-radius: 15px; transition: var(--transition);
-    border: 1px solid rgba(138,0,255,0.1);
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 36px;
+    align-items: start;
 }
-.contact-item:hover { transform: translateX(10px); background: var(--dark-tertiary); border-color: rgba(138,0,255,0.3); }
+.contact-list {
+    display: grid;
+    gap: 14px;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 22px;
+    background: var(--dark-secondary);
+    border-radius: 15px;
+    transition: var(--transition);
+    border: 1px solid rgba(138,0,255,0.16);
+}
+.contact-item:hover { transform: translateX(6px); background: var(--dark-tertiary); border-color: rgba(138,0,255,0.45); }
+.contact-item-left { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.contact-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(138,0,255,0.15); border: 1px solid rgba(138,0,255,0.3);
+    color: var(--accent); font-size: 1.1rem; flex-shrink: 0;
+}
+.contact-item small { display: block; color: var(--gray); font-size: 0.78rem; margin-bottom: 2px; }
+.contact-item a { color: var(--light); text-decoration: none; font-weight: 600; font-size: 0.96rem; word-break: break-all; }
+.contact-item a:hover { color: var(--accent); }
+.copy-email-btn {
+    background: transparent;
+    border: 1px solid rgba(255,204,0,0.45);
+    color: var(--accent);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: var(--transition);
+}
+.copy-email-btn:hover { background: var(--accent); color: var(--dark); }
+
+.contact-form {
+    background: var(--dark-secondary);
+    border: 1px solid rgba(138,0,255,0.2);
+    border-radius: 16px;
+    padding: 28px;
+    display: grid;
+    gap: 16px;
+}
+.contact-form h3 { font-size: 1.25rem; font-weight: 700; }
+.form-field label { display: block; font-size: 0.82rem; color: var(--gray-light); margin-bottom: 6px; }
+.form-field input, .form-field select, .form-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: var(--dark-tertiary);
+    color: var(--light);
+    font-family: inherit;
+    font-size: 0.93rem;
+}
+.form-field textarea { min-height: 92px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Video Lightbox Modal */
+.video-modal {
+    position: fixed; inset: 0; z-index: 2000;
+    background: rgba(0,0,0,0.92);
+    backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center; padding: 20px;
+}
+.video-modal.open { display: flex; }
+.video-modal-dialog { width: 100%; max-width: 960px; }
+.video-modal-dialog.vertical { max-width: 400px; }
+.video-modal-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 12px;
+}
+.video-modal-title { font-weight: 600; font-size: 0.96rem; }
+.video-modal-close {
+    background: var(--dark-tertiary);
+    border: 1px solid rgba(138,0,255,0.4);
+    color: var(--light);
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.video-modal-close:hover { border-color: var(--accent); color: var(--accent); }
+.video-modal-stage {
+    position: relative; aspect-ratio: 16/9; background: #000;
+    border-radius: 12px; overflow: hidden; border: 1px solid rgba(138,0,255,0.35);
+}
+.video-modal-dialog.vertical .video-modal-stage { aspect-ratio: 9/16; }
+.video-modal-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-thumbnail, .short-thumbnail { width: 100%; border: 0; display: block; text-align: left; }
+
+/* ── Subtle Animations & UX Polish ── */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+    z-index: 1200;
+    pointer-events: none;
+    transition: width 0.08s linear;
+}
+
+.new-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--accent);
+    color: #050505;
+    font-size: 0.62rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 9px;
+    border-radius: 5px;
+    z-index: 2;
+    box-shadow: 0 2px 10px rgba(255, 204, 0, 0.35);
+}
+
+@keyframes bgDrift {
+    0%, 100% { transform: scale(1.1) translate3d(0, 0, 0); }
+    50% { transform: scale(1.14) translate3d(0, -10px, 0); }
+}
+body::before {
+    animation: bgDrift 18s ease-in-out infinite;
+    will-change: transform;
+}
+
+.video-card::after, .short-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.05) 50%, transparent 65%);
+    transform: translateX(-110%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.video-card:hover::after, .short-card:hover::after {
+    transform: translateX(110%);
+}
+
+.video-modal.open .video-modal-dialog {
+    animation: modalPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes modalPop {
+    from { opacity: 0; transform: scale(0.96) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(138, 0, 255, 0.45);
+    background: rgba(13, 13, 13, 0.9);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 950;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease, border-color 0.2s ease;
+    backdrop-filter: blur(8px);
+}
+.back-to-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.back-to-top:hover { background: var(--primary); border-color: var(--primary); color: var(--light); }
+
+.copy-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translate(-50%, 16px);
+    background: rgba(13, 13, 13, 0.96);
+    border: 1px solid rgba(255, 204, 0, 0.45);
+    color: var(--light);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    z-index: 2500;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+.copy-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+    body::before { animation: none; }
+    .video-card::after, .short-card::after { display: none; }
+    .scroll-indicator { animation: none; }
+    .video-card, .short-card, .contact-item { transition: none; opacity: 1; transform: none; }
+}
 
 /* Footer */
 footer { background: var(--dark-secondary); padding: 50px 0; text-align: center; border-top: 1px solid rgba(138,0,255,0.15); }
@@ -554,7 +862,7 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
     .hero h1 { font-size: 3.5rem; }
     .about-content { grid-template-columns: 1fr; gap: 50px; }
     .about-image { order: -1; }
-    .about-badge { left: 10px; }
+    .contact-layout { grid-template-columns: 1fr; }
 }
 @media (max-width: 768px) {
     .navbar { padding: 15px 20px;background-color: rgba(0,0,0,.95);backdrop-filter:blur(10px); }
@@ -579,8 +887,9 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
     .hero h1 { font-size: 2.5rem; }
     .section-title { font-size: 2rem; }
     .video-grid { grid-template-columns: 1fr; }
-    .about-stats { width: 100%; grid-template-columns: repeat(2, 1fr); }
-    .about-stat { min-width: 0; }
+    .about-stats { width: 100%; grid-template-columns: repeat(3, 1fr); }
+    .about-stat { min-width: 0; padding: 16px 8px; }
+    .about-stat-number { font-size: 1.55rem; }
     .about-text h3 { font-size: 1.5rem; }
 }
 @media (max-width: 480px) {
@@ -589,12 +898,13 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
     .hero-buttons { flex-direction: column; }
     .btn { width: 100%; text-align: center; }
     .shorts-grid { grid-template-columns: repeat(2, 1fr); }
-    .about-stats { grid-template-columns: repeat(2, 1fr); }
+    .about-stats { grid-template-columns: 1fr; }
 }
     </style>
 </head>
 <body>
 
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="logo-container">
@@ -639,23 +949,26 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
         <div class="about-content">
 
             <div class="about-text">
-                <h3>Cinematic Video Editor.<br><span>Editing Videos That Keep Attention.</span></h3>
+                <h3>YouTube Video Editor.<br><span>Built for Stories That Hold Attention.</span></h3>
                 <p>
-                    I'm Oliver Emad, a video editor specializing in cinematic YouTube content, motion graphics, and high-retention storytelling. Since 2021,
-                    I've worked with multiple creators across different content styles.
+                    I'm Oliver Emad, a video editor focused on long-form YouTube documentaries, brand stories, and sports edits. Since 2022, I've turned scripts and raw footage into engaging videos built for strong retention.
                 </p>
                 <p>
-                    From documentaries and sports edits to branded content and Shorts, I focus on clean pacing, cinematic visuals, and polished motion design that keeps viewers engaged.
+                    I also edit commercial and short-form content — combining clean pacing, motion graphics, and sound design to match each channel's style.
                 </p>
 
-                <div class="about-stats">
+                <div class="about-stats" id="aboutStats">
                     <div class="about-stat">
-                        <div class="about-stat-number">4+</div>
+                        <div class="about-stat-number" data-count="4" data-suffix="+">4+</div>
                         <div class="about-stat-label">Years Active</div>
                     </div>
                     <div class="about-stat">
-                        <div class="about-stat-number">150+</div>
+                        <div class="about-stat-number" data-count="150" data-suffix="+">150+</div>
                         <div class="about-stat-label">Projects Done</div>
+                    </div>
+                    <div class="about-stat">
+                        <div class="about-stat-number" data-count="3" data-suffix="M+">3M+</div>
+                        <div class="about-stat-label">Total Views</div>
                     </div>
                 </div>
 
@@ -679,110 +992,182 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
 
 <!-- Portfolio -->
 <section id="videos" class="portfolio">
+    <span id="documentary" aria-hidden="true"></span>
+    <span id="sports" aria-hidden="true"></span>
     <div class="container">
         <h2 class="section-title">Portfolio</h2>
         <p class="section-subtitle">Featured Video Projects</p>
+        <div class="portfolio-filters" role="tablist" aria-label="Filter video projects">
+            <button type="button" class="filter-btn active" data-filter="all" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="documentary" aria-selected="false">Documentary</button>
+            <button type="button" class="filter-btn" data-filter="sports" aria-selected="false">Sports &amp; Analysis</button>
+        </div>
         <div class="video-grid">
 
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, '3nI3QoVP1bY')">
-                    <img src="https://img.youtube.com/vi/3nI3QoVP1bY/maxresdefault.jpg" alt="Video Title">
-                    <div class="video-play-overlay">
-                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
-                    </div>
-                <span class="short-badge">Video</span>
-                </div>
-                <div class="video-info">
-                <div class="video-info-text">
-                    <h3>Casio: The Watch Designed to Last Forever</h3>
-                    <span class="video-category-badge">Documentary</span>
-                </div>
-                <span class="video-card-number">01</span>
-                </div>
-            </div>
-
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, 'Dr8kPQpxpx4')">
-                    <img src="https://img.youtube.com/vi/Dr8kPQpxpx4/maxresdefault.jpg" alt="Leonardo da Vinci">
+            <div class="video-card" data-category="documentary">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('-ofQt5CWCwo', 'Uniqlo: The Clothes Designed to Be BORING but Brilliant', false)" aria-label="Play Uniqlo: The Clothes Designed to Be BORING but Brilliant">
+                    <img src="https://img.youtube.com/vi/-ofQt5CWCwo/maxresdefault.jpg" alt="Uniqlo: The Clothes Designed to Be BORING but Brilliant" loading="lazy" onerror="this.src='https://img.youtube.com/vi/-ofQt5CWCwo/hqdefault.jpg'">
                     <div class="video-play-overlay">
                         <div class="video-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Video</span>
-                </div>
+                    <span class="new-badge">New</span>
+                </button>
                 <div class="video-info">
                     <div class="video-info-text">
-                        <h3>Leonardo da Vinci</h3>
-                        <span class="video-category-badge">Biographical</span>
+                        <h3>Uniqlo: The Clothes Designed to Be BORING but Brilliant</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Documentary</span>
+                            <span class="video-views-pill"><i class="fas fa-eye"></i> 1.1M+ views</span>
+                        </div>
+                        <div class="video-channel-credit">The Science of Products &bull; 21:47</div>
+                    </div>
+                    <span class="video-card-number">01</span>
+                </div>
+            </div>
+
+            <div class="video-card" data-category="documentary">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('3nI3QoVP1bY', 'Casio: The Watch Designed to Last Forever', false)" aria-label="Play Casio: The Watch Designed to Last Forever">
+                    <img src="https://img.youtube.com/vi/3nI3QoVP1bY/maxresdefault.jpg" alt="Casio: The Watch Designed to Last Forever" loading="lazy" onerror="this.src='https://img.youtube.com/vi/3nI3QoVP1bY/hqdefault.jpg'">
+                    <div class="video-play-overlay">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="short-badge">Video</span>
+                </button>
+                <div class="video-info">
+                    <div class="video-info-text">
+                        <h3>Casio: The Watch Designed to Last Forever</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Documentary</span>
+                            <span class="video-views-pill"><i class="fas fa-eye"></i> 595K views</span>
+                        </div>
+                        <div class="video-channel-credit">The Science of Products &bull; 19:50</div>
                     </div>
                     <span class="video-card-number">02</span>
                 </div>
             </div>
 
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, 'H73VLLDmPPA')">
-                    <img src="https://img.youtube.com/vi/H73VLLDmPPA/maxresdefault.jpg" alt="Argentina's Unsung Hero">
+            <div class="video-card" data-category="documentary">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('e8phEXeHDvo', 'The Most HATED Shoe That Took Over The World', false)" aria-label="Play The Most HATED Shoe That Took Over The World">
+                    <img src="https://img.youtube.com/vi/e8phEXeHDvo/maxresdefault.jpg" alt="The Most HATED Shoe That Took Over The World" loading="lazy" onerror="this.src='https://img.youtube.com/vi/e8phEXeHDvo/hqdefault.jpg'">
                     <div class="video-play-overlay">
                         <div class="video-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Video</span>
-                </div>
+                    <span class="new-badge">New</span>
+                </button>
                 <div class="video-info">
                     <div class="video-info-text">
-                        <h3>Argentina's Unsung Hero</h3>
-                        <span class="video-category-badge">Sports Doc</span>
+                        <h3>The Most HATED Shoe That Took Over The World</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Documentary</span>
+                            <span class="video-views-pill"><i class="fas fa-eye"></i> 237K views</span>
+                        </div>
+                        <div class="video-channel-credit">The Science of Products &bull; 22:26</div>
                     </div>
                     <span class="video-card-number">03</span>
                 </div>
             </div>
 
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, 'qxWnQrkwgVE')">
-                    <img src="https://img.youtube.com/vi/qxWnQrkwgVE/maxresdefault.jpg" alt="Video Thumbnail">
+            <div class="video-card" data-category="documentary">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('qxWnQrkwgVE', 'Chocolate: The Taste Designed To Be Addictive', false)" aria-label="Play Chocolate: The Taste Designed To Be Addictive">
+                    <img src="https://img.youtube.com/vi/qxWnQrkwgVE/maxresdefault.jpg" alt="Chocolate: The Taste Designed To Be Addictive" loading="lazy" onerror="this.src='https://img.youtube.com/vi/qxWnQrkwgVE/hqdefault.jpg'">
                     <div class="video-play-overlay">
                         <div class="video-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Video</span>
-                </div>
+                </button>
                 <div class="video-info">
                     <div class="video-info-text">
                         <h3>Chocolate: The Taste Designed To Be Addictive</h3>
-                        <span class="video-category-badge">Documentary</span>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Documentary</span>
+                        </div>
+                        <div class="video-channel-credit">The Science of Products &bull; 19:35</div>
                     </div>
                     <span class="video-card-number">04</span>
                 </div>
             </div>
 
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, 'AcIHRxtDefE')">
-                    <img src="https://img.youtube.com/vi/AcIHRxtDefE/maxresdefault.jpg" alt="2025 Catan World Championship">
+            <div class="video-card" data-category="sports">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('H73VLLDmPPA', 'Argentina\'s Unsung Hero', false)" aria-label="Play Argentina's Unsung Hero">
+                    <img src="https://img.youtube.com/vi/H73VLLDmPPA/maxresdefault.jpg" alt="Argentina's Unsung Hero" loading="lazy" onerror="this.src='https://img.youtube.com/vi/H73VLLDmPPA/hqdefault.jpg'">
                     <div class="video-play-overlay">
                         <div class="video-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Video</span>
-                </div>
+                </button>
                 <div class="video-info">
                     <div class="video-info-text">
-                        <h3>2025 Catan World Championship</h3>
-                        <span class="video-category-badge">Analysis</span>
+                        <h3>Argentina's Unsung Hero</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Sports Doc</span>
+                            <span class="video-views-pill"><i class="fas fa-eye"></i> 126K views</span>
+                        </div>
+                        <div class="video-channel-credit">Sports Documentary &bull; 15:36</div>
                     </div>
                     <span class="video-card-number">05</span>
                 </div>
             </div>
 
-            <div class="video-card">
-                <div class="video-thumbnail" onclick="playInline(this, '2tugdSRQC8s')">
-                    <img src="https://img.youtube.com/vi/2tugdSRQC8s/maxresdefault.jpg" alt="Tampa Bay's Secret Weapon">
+            <div class="video-card" data-category="sports">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('AcIHRxtDefE', '2025 Catan World Championship', false)" aria-label="Play 2025 Catan World Championship">
+                    <img src="https://img.youtube.com/vi/AcIHRxtDefE/maxresdefault.jpg" alt="2025 Catan World Championship" loading="lazy" onerror="this.src='https://img.youtube.com/vi/AcIHRxtDefE/hqdefault.jpg'">
                     <div class="video-play-overlay">
                         <div class="video-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Video</span>
+                </button>
+                <div class="video-info">
+                    <div class="video-info-text">
+                        <h3>2025 Catan World Championship</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Analysis</span>
+                            <span class="video-views-pill"><i class="fas fa-eye"></i> 52K views</span>
+                        </div>
+                        <div class="video-channel-credit">Competitive Analysis &bull; 13:57</div>
+                    </div>
+                    <span class="video-card-number">06</span>
                 </div>
+            </div>
+
+            <div class="video-card" data-category="documentary">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('Dr8kPQpxpx4', 'Leonardo da Vinci', false)" aria-label="Play Leonardo da Vinci">
+                    <img src="https://img.youtube.com/vi/Dr8kPQpxpx4/maxresdefault.jpg" alt="Leonardo da Vinci" loading="lazy" onerror="this.src='https://img.youtube.com/vi/Dr8kPQpxpx4/hqdefault.jpg'">
+                    <div class="video-play-overlay">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="short-badge">Video</span>
+                </button>
+                <div class="video-info">
+                    <div class="video-info-text">
+                        <h3>Leonardo da Vinci</h3>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Biographical</span>
+                        </div>
+                        <div class="video-channel-credit">Motion &amp; Storytelling Edit &bull; 0:58</div>
+                    </div>
+                    <span class="video-card-number">07</span>
+                </div>
+            </div>
+
+            <div class="video-card" data-category="sports">
+                <button type="button" class="video-thumbnail" onclick="openVideoModal('2tugdSRQC8s', 'Tampa Bay\'s Secret Weapon', false)" aria-label="Play Tampa Bay's Secret Weapon">
+                    <img src="https://img.youtube.com/vi/2tugdSRQC8s/maxresdefault.jpg" alt="Tampa Bay's Secret Weapon" loading="lazy" onerror="this.src='https://img.youtube.com/vi/2tugdSRQC8s/hqdefault.jpg'">
+                    <div class="video-play-overlay">
+                        <div class="video-play-btn"><i class="fas fa-play"></i></div>
+                    </div>
+                    <span class="short-badge">Video</span>
+                </button>
                 <div class="video-info">
                     <div class="video-info-text">
                         <h3>Tampa Bay's Secret Weapon</h3>
-                        <span class="video-category-badge">Sports Analysis</span>
+                        <div class="video-meta-row">
+                            <span class="video-category-badge">Sports Analysis</span>
+                        </div>
+                        <div class="video-channel-credit">NFL Breakdown &bull; 10:52</div>
                     </div>
-                    <span class="video-card-number">06</span>
+                    <span class="video-card-number">08</span>
                 </div>
             </div>
 
@@ -798,13 +1183,13 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
         <div class="shorts-grid">
 
             <div class="short-card">
-                <div class="short-thumbnail" onclick="playInline(this, 'Dpbe5aOLNkg')">
-                    <img src="https://img.youtube.com/vi/Dpbe5aOLNkg/maxresdefault.jpg" alt="Inovent">
+                <button type="button" class="short-thumbnail" onclick="openVideoModal('ENRwGp8VfIE', 'Inovent', true)" aria-label="Play Inovent">
+                    <img src="https://img.youtube.com/vi/ENRwGp8VfIE/hqdefault.jpg" alt="Inovent" loading="lazy">
                     <div class="short-play-overlay">
                         <div class="short-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Short</span>
-                </div>
+                </button>
                 <div class="short-info">
                     <div class="short-info-text">
                         <span>Inovent</span>
@@ -815,13 +1200,13 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
             </div>
 
             <div class="short-card">
-                <div class="short-thumbnail" onclick="playInline(this, 'kmjwWbkCbeY')">
-                    <img src="https://img.youtube.com/vi/kmjwWbkCbeY/maxresdefault.jpg" alt="Jungle Squad">
+                <button type="button" class="short-thumbnail" onclick="openVideoModal('kmjwWbkCbeY', 'Jungle Squad', true)" aria-label="Play Jungle Squad">
+                    <img src="https://img.youtube.com/vi/kmjwWbkCbeY/hqdefault.jpg" alt="Jungle Squad" loading="lazy">
                     <div class="short-play-overlay">
                         <div class="short-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Short</span>
-                </div>
+                </button>
                 <div class="short-info">
                     <div class="short-info-text">
                         <span>Jungle Squad</span>
@@ -832,13 +1217,13 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
             </div>
 
             <div class="short-card">
-                <div class="short-thumbnail" onclick="playInline(this, 'LfA4T08_YY0')">
-                    <img src="https://img.youtube.com/vi/LfA4T08_YY0/maxresdefault.jpg" alt="Marketing">
+                <button type="button" class="short-thumbnail" onclick="openVideoModal('Dpbe5aOLNkg', 'Marketing', true)" aria-label="Play Marketing">
+                    <img src="https://img.youtube.com/vi/Dpbe5aOLNkg/hqdefault.jpg" alt="Marketing" loading="lazy">
                     <div class="short-play-overlay">
                         <div class="short-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Short</span>
-                </div>
+                </button>
                 <div class="short-info">
                     <div class="short-info-text">
                         <span>Marketing</span>
@@ -849,13 +1234,13 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
             </div>
 
             <div class="short-card">
-                <div class="short-thumbnail" onclick="playInline(this, 'ENRwGp8VfIE')">
-                    <img src="https://img.youtube.com/vi/ENRwGp8VfIE/maxresdefault.jpg" alt="Your Youth Has Returned">
+                <button type="button" class="short-thumbnail" onclick="openVideoModal('LfA4T08_YY0', 'Your Youth Has Returned', true)" aria-label="Play Your Youth Has Returned">
+                    <img src="https://img.youtube.com/vi/LfA4T08_YY0/hqdefault.jpg" alt="Your Youth Has Returned" loading="lazy">
                     <div class="short-play-overlay">
                         <div class="short-play-btn"><i class="fas fa-play"></i></div>
                     </div>
                     <span class="short-badge">Short</span>
-                </div>
+                </button>
                 <div class="short-info">
                     <div class="short-info-text">
                         <span>Your Youth Has Returned</span>
@@ -869,41 +1254,233 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
     </div>
 </section>
 
-<!-- Footer / Contact -->
-<footer id="contact">
+<!-- Contact -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Send your channel link and project details — let's build your next video.</p>
+        <div class="contact-layout">
+            <div class="contact-list">
+                <div class="contact-item visible">
+                    <div class="contact-item-left">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <small>Email</small>
+                            <a href="mailto:oliver@oe-videoeditor.online">oliver@oe-videoeditor.online</a>
+                        </div>
+                    </div>
+                    <button type="button" class="copy-email-btn" onclick="copyEmail(this, 'oliver@oe-videoeditor.online')">Copy</button>
+                </div>
+                <div class="contact-item visible">
+                    <div class="contact-item-left">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <small>WhatsApp</small>
+                            <a href="https://wa.me/201552357378" target="_blank" rel="noopener">+20 155 235 7378</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-item visible">
+                    <div class="contact-item-left">
+                        <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                        <div>
+                            <small>Instagram</small>
+                            <a href="https://www.instagram.com/oe_oliveremad/" target="_blank" rel="noopener">@oe_oliveremad</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-cut-note">
+                    <strong>Want to test the fit risk-free?</strong> Send 1–2 minutes of raw footage from your next video and I'll cut a <strong>free 30-second sample sequence</strong> before we commit.
+                </div>
+            </div>
+
+            <form class="contact-form" id="briefForm">
+                <h3>Quick Project Brief</h3>
+                <div class="form-field">
+                    <label for="channelInput">Channel URL or Name</label>
+                    <input id="channelInput" type="text" placeholder="youtube.com/@yourchannel" required>
+                </div>
+                <div class="form-field">
+                    <label for="formatSelect">Project Type</label>
+                    <select id="formatSelect">
+                        <option value="Long-form Documentary">Long-form Documentary</option>
+                        <option value="Sports Doc / Analysis">Sports Doc / Analysis</option>
+                        <option value="Shorts / Commercial">Shorts / Commercial</option>
+                        <option value="Free 30-sec Test Cut">Free 30-sec Test Cut</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="notesInput">Details (length, reference style, deadline)</label>
+                    <textarea id="notesInput" placeholder="Tell me about the video and upload schedule..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; text-align: center;">Send Brief via Email</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
     <div class="container">
         <div class="footer-content">
             <div class="footer-logo">OE_videoeditor<span class="dot">.</span></div>
             <div class="social-links">
-                <a href="https://www.instagram.com/oe_oliveremad/" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://wa.me/201552357378" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:oliver@oe-videoeditor.online" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.instagram.com/oe_oliveremad/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/201552357378" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
             </div>
             <p class="copyright">
-                &copy; 2026 Oliver. All rights reserved.
-            </p>
-            <p class="copyright" style="margin-top: 8px; font-size: 0.85rem;">
-                Website by Arsany Emad — 
-                <a href="https://wa.me/201212829615" target="_blank" style="color: var(--accent); text-decoration: none; font-weight: 600;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">
-                    <i class="fab fa-whatsapp"></i> 01212829615
-                </a>
+                &copy; 2026 Oliver Emad. All rights reserved.
             </p>
         </div>
     </div>
 </footer>
 
+<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">Email copied to clipboard</div>
+
+<!-- Video Lightbox Modal -->
+<div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" aria-hidden="true">
+    <div class="video-modal-dialog" id="videoModalDialog">
+        <div class="video-modal-head">
+            <div class="video-modal-title" id="videoModalTitle"></div>
+            <div class="video-modal-actions">
+                <a class="video-modal-yt" id="videoModalYt" href="#" target="_blank" rel="noopener"><i class="fab fa-youtube"></i> Watch on YouTube</a>
+                <button type="button" class="video-modal-close" id="videoModalClose">Close</button>
+            </div>
+        </div>
+        <div class="video-modal-stage" id="videoModalStage"></div>
+    </div>
+</div>
+
 <script>
-    /* ── Inline video player ── */
-    function playInline(thumbnail, videoId) {
+    /* ── Lightbox video player (prevents overlapping audio) ── */
+    const videoModal = document.getElementById('videoModal');
+    const videoModalDialog = document.getElementById('videoModalDialog');
+    const videoModalTitle = document.getElementById('videoModalTitle');
+    const videoModalStage = document.getElementById('videoModalStage');
+    const videoModalClose = document.getElementById('videoModalClose');
+
+    const videoModalYt = document.getElementById('videoModalYt');
+    function openVideoModal(videoId, title, isVertical) {
+        videoModalTitle.textContent = title || 'Video Preview';
+        if (videoModalYt) videoModalYt.href = `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
+        videoModalDialog.classList.toggle('vertical', !!isVertical);
         const iframe = document.createElement('iframe');
-        iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&controls=1&playsinline=1`;
-        iframe.frameBorder = '0';
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&controls=1&rel=0&playsinline=1`;
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         iframe.allowFullscreen = true;
-        iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:none;';
-        thumbnail.innerHTML = '';
-        thumbnail.appendChild(iframe);
-        thumbnail.style.cursor = 'default';
-        thumbnail.onclick = null;
+        iframe.title = title || 'YouTube Video';
+        videoModalStage.innerHTML = '';
+        videoModalStage.appendChild(iframe);
+        videoModal.classList.add('open');
+        videoModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        videoModalClose.focus();
+    }
+
+    function closeVideoModal() {
+        videoModal.classList.remove('open');
+        videoModal.setAttribute('aria-hidden', 'true');
+        videoModalStage.innerHTML = '';
+        document.body.style.overflow = '';
+    }
+
+    videoModalClose.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', e => { if (e.target === videoModal) closeVideoModal(); });
+
+    /* ── Portfolio filter tabs + n8n hash deep-linking ── */
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const videoCards = document.querySelectorAll('#videos .video-card');
+
+    function applyFilter(filter) {
+        const valid = ['all', 'documentary', 'sports'].includes(filter) ? filter : 'all';
+        filterBtns.forEach(btn => {
+            const active = btn.dataset.filter === valid;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-selected', String(active));
+        });
+        videoCards.forEach(card => {
+            const show = valid === 'all' || card.dataset.category === valid;
+            card.classList.toggle('is-hidden', !show);
+        });
+    }
+
+    filterBtns.forEach(btn => btn.addEventListener('click', () => applyFilter(btn.dataset.filter)));
+    function syncFilterFromHash() {
+        const h = window.location.hash.replace('#', '').toLowerCase();
+        if (h === 'documentary' || h === 'sports') applyFilter(h);
+    }
+    window.addEventListener('hashchange', syncFilterFromHash);
+    syncFilterFromHash();
+
+    /* ── Copy email & Quick Brief mailto ── */
+    const copyToast = document.getElementById('copyToast');
+    let toastTimer = null;
+    function showToast(msg) {
+        if (!copyToast) return;
+        copyToast.textContent = msg;
+        copyToast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => copyToast.classList.remove('show'), 1800);
+    }
+
+    async function copyEmail(btn, email) {
+        try {
+            await navigator.clipboard.writeText(email);
+            const prev = btn.textContent;
+            btn.textContent = 'Copied!';
+            showToast('Email copied: ' + email);
+            setTimeout(() => { btn.textContent = prev; }, 1600);
+        } catch (e) {
+            btn.textContent = 'Select';
+        }
+    }
+
+    document.getElementById('briefForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const ch = document.getElementById('channelInput').value.trim();
+        const fmt = document.getElementById('formatSelect').value;
+        const notes = document.getElementById('notesInput').value.trim();
+        const subject = `Video Editing Inquiry — ${ch} (${fmt})`;
+        const body = `Channel: ${ch}\nProject Type: ${fmt}\n\nDetails:\n${notes || '-'}\n`;
+        window.location.href = `mailto:oliver@oe-videoeditor.online?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+
+    /* ── Scroll progress bar & back-to-top ── */
+    const scrollProgress = document.getElementById('scrollProgress');
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (scrollProgress) scrollProgress.style.width = `${Math.min(100, (scrollTop / maxScroll) * 100)}%`;
+        if (backToTop) backToTop.classList.toggle('show', scrollTop > 520);
+    }, { passive: true });
+    if (backToTop) backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    /* ── Animated stat count-up ── */
+    const aboutStats = document.getElementById('aboutStats');
+    if (aboutStats && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const statsObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.querySelectorAll('[data-count]').forEach(el => {
+                    const target = Number(el.dataset.count);
+                    const suffix = el.dataset.suffix || '';
+                    const duration = 900;
+                    const start = performance.now();
+                    function tick(now) {
+                        const t = Math.min(1, (now - start) / duration);
+                        const eased = 1 - Math.pow(1 - t, 3);
+                        el.textContent = Math.round(target * eased) + suffix;
+                        if (t < 1) requestAnimationFrame(tick);
+                    }
+                    requestAnimationFrame(tick);
+                });
+                obs.disconnect();
+            });
+        }, { threshold: 0.4 });
+        statsObserver.observe(aboutStats);
     }
 
     /* ── Mobile menu toggle ── */
@@ -933,7 +1510,12 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
 
     backdrop.addEventListener('click', closeMenu);
     navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+            if (videoModal.classList.contains('open')) closeVideoModal();
+            else closeMenu();
+        }
+    });
 
     /* ── Smooth anchor scroll ── */
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
