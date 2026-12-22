@@ -830,6 +830,72 @@ body::before {
     .video-card, .short-card, .contact-item { transition: none; opacity: 1; transform: none; }
 }
 
+/* Testimonial */
+.testimonial-section { padding: 40px 0 70px; }
+.testimonial-card {
+    max-width: 860px;
+    margin: 0 auto;
+    background: rgba(18, 18, 22, 0.78);
+    border: 1px solid rgba(138, 0, 255, 0.28);
+    border-radius: 20px;
+    padding: 36px 40px;
+    position: relative;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+.testimonial-quote-icon {
+    color: var(--accent);
+    font-size: 1.5rem;
+    opacity: 0.85;
+    margin-bottom: 14px;
+    display: inline-block;
+}
+.testimonial-text {
+    color: var(--light);
+    font-size: 1.12rem;
+    line-height: 1.75;
+    font-weight: 400;
+    margin: 0 0 24px;
+}
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.testimonial-name {
+    color: var(--light);
+    font-weight: 700;
+    font-size: 1rem;
+    display: block;
+}
+.testimonial-role {
+    color: var(--gray);
+    font-size: 0.88rem;
+}
+.testimonial-role a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+.testimonial-role a:hover { opacity: 0.8; text-decoration: underline; }
+.testimonial-badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+    border: 1px solid rgba(255, 204, 0, 0.32);
+    background: rgba(255, 204, 0, 0.08);
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+@media (max-width: 640px) {
+    .testimonial-card { padding: 26px 22px; }
+    .testimonial-text { font-size: 1rem; }
+}
+
 /* Footer */
 footer { background: var(--dark-secondary); padding: 50px 0; text-align: center; border-top: 1px solid rgba(138,0,255,0.15); }
 .footer-content { display: flex; flex-direction: column; align-items: center; gap: 25px; }
@@ -1250,6 +1316,23 @@ footer { background: var(--dark-secondary); padding: 50px 0; text-align: center;
                 </div>
             </div>
 
+        </div>
+    </div>
+</section>
+
+<!-- Client Testimonial -->
+<section id="testimonial" class="testimonial-section">
+    <div class="container">
+        <div class="testimonial-card">
+            <i class="fas fa-quote-left testimonial-quote-icon" aria-hidden="true"></i>
+            <p class="testimonial-text">"I worked with Oliver on the edit of my YouTube videos and I'm really happy with the results. He took the raw material and shaped it into a story that's clear and easy to follow. The pacing is tight, the visuals support what's being said, and the details feel considered. He communicated well and took feedback on board. I'd recommend him to any creator looking for a reliable editor."</p>
+            <div class="testimonial-author">
+                <div>
+                    <span class="testimonial-name">Saurabh Verma</span>
+                    <span class="testimonial-role">Creator, <a href="https://www.youtube.com/@TheScienceOfProducts" target="_blank" rel="noopener">The Science of Products</a></span>
+                </div>
+                <span class="testimonial-badge">1.1M+ &amp; 595K+ View Videos</span>
+            </div>
         </div>
     </div>
 </section>
